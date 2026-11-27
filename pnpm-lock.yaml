@@ -75,9 +75,6 @@ catalogs:
     vitepress:
       specifier: ^1.6.4
       version: 1.6.4
-    vitepress-demo-plugin:
-      specifier: ^1.8.0
-      version: 1.8.0
     vitest:
       specifier: ^4.1.11
       version: 4.1.11
@@ -200,9 +197,6 @@ importers:
       vitepress:
         specifier: 'catalog:'
         version: 1.6.4(@algolia/client-search@5.60.0)(@types/node@24.19.2)(lightningcss@1.33.0)(postcss@8.5.30)(search-insights@2.17.3)(typescript@5.9.3)
-      vitepress-demo-plugin:
-        specifier: 'catalog:'
-        version: 1.8.0(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.60.0)(@types/node@24.19.2)(lightningcss@1.33.0)(postcss@8.5.30)(search-insights@2.17.3)(typescript@5.9.3))(vue@3.5.44(typescript@5.9.3))
       vue:
         specifier: 'catalog:'
         version: 3.5.44(typescript@5.9.3)
@@ -3526,13 +3520,6 @@ packages:
       yaml:
         optional: true
 
-  vitepress-demo-plugin@1.8.0:
-    resolution: {integrity: sha512-HtEsYPRtKTJNbC1kE+LmA8sL+nwKFNc9lkox8XtTS97LKIbr/GaXhlA+ocANc7TWhRsDEfNiCjiVm++CwSxaGg==}
-    peerDependencies:
-      shiki: '*'
-      vitepress: '*'
-      vue: ^3.2.0
-
   vitepress@1.6.4:
     resolution: {integrity: sha512-+2ym1/+0VVrbhNyRoFFesVvBvHAVMZMK0rw60E3X/5349M1GuVdKeazuksqopEdvkKwKGs21Q729jX81/bkBJg==}
     hasBin: true
@@ -6800,12 +6787,6 @@ snapshots:
       jiti: 2.7.0
       tsx: 4.23.15
       yaml: 2.9.1
-
-  vitepress-demo-plugin@1.8.0(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.60.0)(@types/node@24.19.2)(lightningcss@1.33.0)(postcss@8.5.30)(search-insights@2.17.3)(typescript@5.9.3))(vue@3.5.44(typescript@5.9.3)):
-    dependencies:
-      shiki: 2.5.0
-      vitepress: 1.6.4(@algolia/client-search@5.60.0)(@types/node@24.19.2)(lightningcss@1.33.0)(postcss@8.5.30)(search-insights@2.17.3)(typescript@5.9.3)
-      vue: 3.5.44(typescript@5.9.3)
 
   vitepress@1.6.4(@algolia/client-search@5.60.0)(@types/node@24.19.2)(lightningcss@1.33.0)(postcss@8.5.30)(search-insights@2.17.3)(typescript@5.9.3):
     dependencies:

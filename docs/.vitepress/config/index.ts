@@ -1,10 +1,10 @@
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitepress';
-import { vitepressDemoPlugin } from 'vitepress-demo-plugin';
-import { deriveSidebar } from './config/sidebar';
+import { demoPlugin } from '../plugins';
+import { deriveSidebar } from './sidebar';
 
-const docsRoot = fileURLToPath(new URL('..', import.meta.url));
-const pkgRoot = fileURLToPath(new URL('../../packages/core/index.ts', import.meta.url));
+const docsRoot = fileURLToPath(new URL('../../', import.meta.url));
+const pkgRoot = fileURLToPath(new URL('../../../packages/core/index.ts', import.meta.url));
 
 export default defineConfig({
   // GitHub Pages project sites live under `/<repo>/`; the deploy workflow sets DOCS_BASE.
@@ -25,7 +25,7 @@ export default defineConfig({
   },
   markdown: {
     config(md) {
-      md.use(vitepressDemoPlugin);
+      md.use(demoPlugin);
     },
   },
   themeConfig: {

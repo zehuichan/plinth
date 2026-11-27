@@ -8,7 +8,11 @@ export default defineConfig({
         test: {
           name: 'node',
           environment: 'node',
-          include: ['scripts/**/*.test.mjs', 'internal/**/*.test.ts'],
+          include: [
+            'scripts/**/*.test.mjs',
+            'internal/**/*.test.ts',
+            'docs/.vitepress/**/*.test.ts',
+          ],
         },
       },
       {

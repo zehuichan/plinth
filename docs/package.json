@@ -13,7 +13,6 @@
     "@internal/build": "workspace:*",
     "@plinth/ui": "workspace:*",
     "vitepress": "catalog:",
-    "vitepress-demo-plugin": "catalog:",
     "vue": "catalog:"
   }
 }

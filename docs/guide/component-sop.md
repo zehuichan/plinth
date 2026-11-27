@@ -175,7 +175,9 @@ describe('PlDatePicker', () => {
 - props、events 和 slots 说明
 - 容易误用的边界条件
 
-示例组件放在同目录的 `demo/` 中。文档侧边栏根据 frontmatter 自动生成：
+示例组件放在同目录的 `demo/` 中，页面里用 `<demo vue="./demo/basic.vue" />` 引入。标签必须自闭合并单独占一行，可选 `title` 和 `description`（支持行内 Markdown）。文档站会渲染示例并附上可展开的源码。
+
+文档侧边栏根据 frontmatter 自动生成：
 
 ```yaml
 ---
